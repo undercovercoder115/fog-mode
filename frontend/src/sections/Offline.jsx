@@ -1,0 +1,5 @@
+import Headline from '../components/Headline'
+export default function Offline({saved,online,onClear}){return(<section className="mx-auto max-w-[1360px] px-5 sm:px-8 py-24 grid md:grid-cols-12 gap-10">
+ <div className="md:col-span-5"><Headline as="h2" className="headline">Signal drops. Your plan should not.</Headline><p className="mt-4 text-soft">Use Save for offline in the demo. Your journey is stored on this device only.</p></div>
+ <div className="md:col-span-6 md:col-start-7">{!online&&<p role="status" className="bg-ink text-paper p-3 mono mb-4">Offline - last updated {saved?saved.at:'14:32'}</p>}
+  {saved?<div className="box p-5"><p className="mono text-sm text-soft">Saved {saved.at}</p><p className="font-serif text-xl mt-1">{saved.train1} to {saved.train2} at {saved.station}</p><p className="mt-1">Risk: {saved.level}. Delay {saved.delay} min.</p><button className="btn btn-ghost mt-4" onClick={onClear}>Remove saved journey</button></div>:<p className="box p-5 text-soft">Nothing saved yet. Turn on airplane mode after saving to see the banner.</p>}</div></section>)}

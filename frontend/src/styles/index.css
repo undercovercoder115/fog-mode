@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@theme {
+  --font-serif: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; --font-sans: 'Instrument Sans', system-ui, sans-serif; --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --color-paper: var(--paper); --color-fog: var(--fog); --color-mist: var(--mist); --color-ink: var(--ink); --color-soft: var(--soft);
+  --color-signal: var(--signal); --color-safe: var(--safe); --color-warn: var(--warn); --color-danger: var(--danger);
+}
+:root{--paper:#F2F1EC;--fog:#E2E1DA;--mist:#B4B9BE;--ink:#151D27;--soft:#4A5561;--signal:#D99A45;--safe:#2F6B45;--warn:#855600;--danger:#A32B25;--rule:#151D2733}
+html{scroll-behavior:auto}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-sans);overflow-x:hidden;position:relative}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.07;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--signal)}
+.h-display{font-family:var(--font-serif);font-weight:400;line-height:.9;letter-spacing:.01em;font-size:clamp(2.5rem,6.5vw,5.75rem)}
+.headline{font-family:var(--font-serif);font-weight:400;line-height:.95;letter-spacing:.01em;font-size:clamp(2.6rem,7vw,5.5rem)}
+.font-serif{font-weight:400;letter-spacing:.02em}
+.navlink{position:relative}.navlink::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:var(--signal);transform:scaleX(0);transform-origin:left;transition:transform .3s}.navlink:hover::after,.navlink:focus-visible::after{transform:scaleX(1)}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.rule{border-top:1px solid var(--rule)}.box{border:1px solid var(--rule)}
+@layer components{
+.btn{min-height:44px;padding:.65rem 1.25rem;font-weight:600;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--ink);cursor:pointer}
+.btn-signal{background:var(--signal);color:var(--ink)}.btn-ghost{background:transparent}
+}
+.flap{display:inline-block;background:var(--ink);color:var(--paper);padding:.1em .35em;margin-right:2px;border-radius:2px;position:relative}
+.flap::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid #ffffff33}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.drift{animation:drift 90s linear infinite}
+@keyframes pop{0%{transform:translateY(6px);opacity:0}100%{transform:none;opacity:1}}
+.pop{animation:pop .4s ease-out}
+@media (prefers-reduced-motion:reduce){.drift,.pop{animation:none}*{scroll-behavior:auto!important}}
