@@ -221,7 +221,8 @@ copy .env.example .env
 Add your AWS Lambda Function URL to `.env`:
 
 ```env
-VITE_API_URL=YOUR_LAMBDA_FUNCTION_URL
+VITE_API_URL=https://a4qhfistekyscvukg66nndw2zu0mgpoe.lambda-url.ap-south-1.on.aws/
+
 ```
 
 Install dependencies:
