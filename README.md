@@ -23,4 +23,4 @@ Lambda, DynamoDB, SNS, EventBridge
 Ms.Janhavi Shingre, Ms.Navneeta Joshi, Ms.Mallika 
 
 ## AI tools used
-Claude (Anthropic) was used for planning help.
+Claude (Anthropic) was used for planning help and to debug .
