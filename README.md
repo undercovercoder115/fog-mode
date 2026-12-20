@@ -21,7 +21,7 @@ Lambda, DynamoDB, SNS, EventBridge
 
 ## Team
 Ms.Janhavi Shingre 
-Ms.Navneeta Joshi : backend logic(python)
+Ms.Navneeta Joshi : backend logic(python)'n
 Ms.Mallika 
 
 ## AI tools used
