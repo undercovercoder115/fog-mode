@@ -100,10 +100,7 @@ The backend stores journey information in DynamoDB and uses Amazon SNS to send e
 EventBridge can trigger periodic checks of saved journeys.
 
 A separate machine-learning module contains the delay prediction model and connection analysis logic.
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
+
 ---
 
 ## Machine Learning
