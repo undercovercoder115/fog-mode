@@ -281,7 +281,7 @@ Deploy `lambda_function.py` to AWS Lambda with the required IAM permissions and 
 |---|---|
 | Ms. Janhavi Shingre | Project development |
 | Ms. Navneeta Joshi | Backend logic (Python) |
-| Ms. Mallika | Project development |
+| Ms. Mallika Naygar| Project development |
 
 ---
 
