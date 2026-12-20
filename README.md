@@ -6,6 +6,7 @@ A smarter train-connection companion that helps travellers avoid missing connect
 Built for **Winter Hacks 2026**.
 
 > The fog is thick. Your connection is twenty minutes away. Know your risk before it's too late.
+website_url=https://fog-mode-o6eodl.amplify.app/
 
 ---
 
