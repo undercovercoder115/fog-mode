@@ -20,7 +20,7 @@ Lambda, DynamoDB, SNS, EventBridge
 - The "Watch a real connection" section uses the live AWS backend.
 
 ## Team
-Ms.Janhavi Shingre ,
+Ms.Janhavi Shingre : AWS services and planning the draft ,
 Ms.Navneeta Joshi : backend logic(python) ,
 Ms.Mallika 
 
